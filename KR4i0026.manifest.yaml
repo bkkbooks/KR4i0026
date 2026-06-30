@@ -1,0 +1,52 @@
+canonical_identifier: bkk:krp/KR4i0026/v1
+canonical_location: https://kanripo.org/bkk/KR4i0026/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 觀林詩話
+  date: '2015-08-25 00:45:04.558079'
+  source:
+    repository: kanripo
+    path: KR4i0026
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR4i0026_000.yaml, hash: 'sha256:bc8b9f592ba917e85e22fd6ceaca99cc4f7b7baf07c5c318327926ad24b01324'}
+  - {seq: 1, filename: KR4i0026_001.yaml, hash: 'sha256:8393c7736e43e84e3430b72d2afb289a1968ee1f41bd146cf85e99c203fef461'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4i0026_000.markers.yaml, hash: 'sha256:5277ce0ef7ab48baf9376377771b2d4e579aad68997d53c601bb141be89c948b'}
+  - {seq: 1, role: markers, filename: assets/KR4i0026_001.markers.yaml, hash: 'sha256:9f373c30c840f97976f5889d6d1e75b106739beb366052f0896d0de999c220bd'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4i0026_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 916
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4i0026_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 7919
+  label: 觀林詩話
+  type: section
+  level: 1
+hash: sha256:923c4f4cf086dc9a2896b4637a98335afca4d2a3c964be49419257e0884d9c1f
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
