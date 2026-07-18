@@ -20,8 +20,8 @@ assets:
   - {seq: 0, filename: KR4i0026_000-WYG.yaml, hash: 'sha256:311fe1618ed3424bf124b7f90a45d556e0f972618067c3a814f18d3fa12de7f7'}
   - {seq: 1, filename: KR4i0026_001-WYG.yaml, hash: 'sha256:dbfca21690bcba70593ded7550ef18407a9163b95b1e8ec99fb821ec92db3b90'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4i0026_000-WYG.markers.yaml, hash: 'sha256:7a5bf36cf1b967c0627af1747687fb6203e81b23d452828ca15b7fdb1aa22703'}
-  - {seq: 1, role: markers, filename: assets/KR4i0026_001-WYG.markers.yaml, hash: 'sha256:301636638d36803e76fcea7252605a220c1ab8454efaf273cc76dd73902becbd'}
+  - {seq: 0, role: markers, filename: assets/KR4i0026_000-WYG.markers.yaml, hash: 'sha256:ce6d885baf6fbe9fceedc31bd509eedd9f624b273d8b0eddcd9486641f34d318'}
+  - {seq: 1, role: markers, filename: assets/KR4i0026_001-WYG.markers.yaml, hash: 'sha256:9afe1798e0d9a0271a4abbc971caa4af848135a48e7f935801840519a631a844'}
 table_of_contents:
 - ref:
     seq: 0
@@ -43,4 +43,4 @@ table_of_contents:
   label: 觀林詩話
   type: section
   level: 1
-hash: sha256:a3c783d5cd6dbc086c5124d897ba87887bfb10936d69ce277d5eaefeca57d84d
+hash: sha256:c2d2b3b3455f4a64c7f951dce6b5168270dd3d090dff13ae1851d30e40d624ac

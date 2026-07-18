@@ -23,8 +23,8 @@ assets:
   - {seq: 0, filename: KR4i0026_000.yaml, hash: 'sha256:08112418aad51d947b5c6993e18e7c950a0bd144c30d0e400ddef11e237683e2'}
   - {seq: 1, filename: KR4i0026_001.yaml, hash: 'sha256:d8e88e9432dc6b55d1ed8018fd33249214500bfde8afbdc39900e1f9ed836056'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR4i0026_000.markers.yaml, hash: 'sha256:8b0f48e15beac95922266acace0d8268254cde7c2186264284d4474e3dd7627f'}
-  - {seq: 1, role: markers, filename: assets/KR4i0026_001.markers.yaml, hash: 'sha256:efd8a61cd77afa253722ed8868cf6cf88e010b2dfec1426118801b1df5aec47b'}
+  - {seq: 0, role: markers, filename: assets/KR4i0026_000.markers.yaml, hash: 'sha256:d01153f68370961579dab8e016e5a86af7488e691cffe5cba234bdfd11116bbf'}
+  - {seq: 1, role: markers, filename: assets/KR4i0026_001.markers.yaml, hash: 'sha256:fe42c2c454a46eef9068d4e47e97f128069955b06b5bc540719c27a1a417177f'}
 table_of_contents:
 - ref:
     seq: 0
@@ -46,7 +46,7 @@ table_of_contents:
   label: 觀林詩話
   type: section
   level: 1
-hash: sha256:c47f0666c8e8665109f66860b03868bd49978e9a6a8c81ba54051ca1d1be960c
+hash: sha256:f01ad3f5f23eaf6bfcf3293251e3687b538c11f37041de7517017a61c0d4ba5d
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
